@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, PieChart, Pie, Cell, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar } from 'recharts';
-import { TrendingUp, DollarSign, Users, Target, Activity, Filter, Layers, Smartphone, Globe, TvMinimal } from 'lucide-react';
+import { TrendingUp, DollarSign, Users, Target, Activity, Filter, Layers, Smartphone, Globe, TvMinimal, AlertTriangle, CheckCircle, XCircle, TrendingDown } from 'lucide-react';
 
 interface ShowData {
   showName: string;
@@ -660,6 +660,169 @@ export default function Dashboard() {
                 <Bar dataKey="trials" fill={STAGE_COLORS.primary} radius={[8, 8, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
+          </div>
+        </div>
+
+        {/* Strategic Insights */}
+        <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+          <h2 className="text-2xl font-bold mb-6" style={{ color: STAGE_COLORS.primary }}>
+            Strategic Insights
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-red-50 border-2 border-red-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <AlertTriangle className="w-6 h-6 text-red-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-red-900 mb-2">Portfolio Over-Concentration</h3>
+                  <p className="text-sm text-red-800">
+                    Saanwari dominates with <strong>73% of total spend</strong> (₹15.4L). High risk if performance drops.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-blue-50 border-2 border-blue-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <TrendingUp className="w-6 h-6 text-blue-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-blue-900 mb-2">Meta vs Google Performance</h3>
+                  <p className="text-sm text-blue-800">
+                    Meta delivers <strong>₹321 CAC</strong> vs Google's <strong>₹434 CAC</strong>. Meta is 35% more efficient.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-yellow-50 border-2 border-yellow-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <TrendingDown className="w-6 h-6 text-yellow-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-yellow-900 mb-2">Budget Wastage on Zombie Shows</h3>
+                  <p className="text-sm text-yellow-800">
+                    BewafaDarling & VideshiBahu: <strong>₹22K spent, 17 trials</strong>. Pause immediately.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-red-50 border-2 border-red-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <XCircle className="w-6 h-6 text-red-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-red-900 mb-2">Web Platform Disaster</h3>
+                  <p className="text-sm text-red-800">
+                    Meta Web: <strong>₹151K spent, 0% IR, 0% TR</strong>. Zero conversion despite high TCR.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-orange-50 border-2 border-orange-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <AlertTriangle className="w-6 h-6 text-orange-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-orange-900 mb-2">TCR Crisis</h3>
+                  <p className="text-sm text-orange-800">
+                    Portfolio avg <strong>32.1% TCR vs &lt;30% target</strong>. Losing ₹3.2L in refunds.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-green-50 border-2 border-green-200 p-5 rounded-lg">
+              <div className="flex items-start gap-3">
+                <CheckCircle className="w-6 h-6 text-green-600 mt-1" />
+                <div>
+                  <h3 className="font-bold text-green-900 mb-2">31st Show Scaling Opportunity</h3>
+                  <p className="text-sm text-green-800">
+                    Best IR% (21.1%), TR% (28.4%). <strong>Scale to ₹1.5L/day</strong> for +870 trials/month.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* 7-Day Action Plan */}
+        <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+          <h2 className="text-2xl font-bold mb-6" style={{ color: STAGE_COLORS.primary }}>
+            7-Day Action Plan
+          </h2>
+
+          <div className="space-y-6">
+            <div className="border-l-4 border-red-500 pl-6">
+              <h3 className="font-bold text-lg text-red-900 mb-3">DAY 1-2: Emergency Measures</h3>
+              <ul className="space-y-2 text-gray-700">
+                <li className="flex items-start gap-2">
+                  <span className="text-red-600 font-bold">▶</span>
+                  <span>Pause BewafaDarling, VideshiBahu, Akshar, Punarjanam (Meta &amp; Google)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-red-600 font-bold">▶</span>
+                  <span>Kill Meta Web campaign for Saanwari immediately</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-red-600 font-bold">▶</span>
+                  <span>Reduce Saanwari Meta App spend from ₹35K/day to ₹20K/day</span>
+                </li>
+              </ul>
+              <p className="text-sm font-semibold text-red-700 mt-3">Expected Impact: Save ₹22K/day, reduce portfolio risk</p>
+            </div>
+
+            <div className="border-l-4 border-blue-500 pl-6">
+              <h3 className="font-bold text-lg text-blue-900 mb-3">DAY 3-5: Optimization</h3>
+              <ul className="space-y-2 text-gray-700">
+                <li className="flex items-start gap-2">
+                  <span className="text-blue-600 font-bold">▶</span>
+                  <span>Scale 31st Show Meta App from ₹21K/day to ₹50K/day</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-blue-600 font-bold">▶</span>
+                  <span>Launch new creatives for JholaChhap (current IR 6.8% too low)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-blue-600 font-bold">▶</span>
+                  <span>Test Google for 31st Show (₹10K/day budget)</span>
+                </li>
+              </ul>
+              <p className="text-sm font-semibold text-blue-700 mt-3">Expected Impact: +870 trials/month from 31st, improve JholaChhap ROI</p>
+            </div>
+
+            <div className="border-l-4 border-green-500 pl-6">
+              <h3 className="font-bold text-lg text-green-900 mb-3">DAY 6-7: Monitoring &amp; Iteration</h3>
+              <ul className="space-y-2 text-gray-700">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-600 font-bold">▶</span>
+                  <span>Track TCR daily for Saanwari, 31st, JholaChhap</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-600 font-bold">▶</span>
+                  <span>Monitor 31st Google test campaign (pause if CAC &gt; ₹400)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-600 font-bold">▶</span>
+                  <span>Review new JholaChhap creatives' IR% (target &gt; 12%)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-gradient-to-r from-green-50 to-blue-50 border-2 border-green-400 p-6 rounded-lg mt-6">
+              <h3 className="font-bold text-xl text-green-900 mb-4">Projected 30-Day Impact</h3>
+              <div className="grid grid-cols-3 gap-4">
+                <div className="text-center">
+                  <p className="text-3xl font-bold text-green-600">₹308K</p>
+                  <p className="text-sm text-gray-700">Savings</p>
+                </div>
+                <div className="text-center">
+                  <p className="text-3xl font-bold text-blue-600">+1,870</p>
+                  <p className="text-sm text-gray-700">Additional Trials</p>
+                </div>
+                <div className="text-center">
+                  <p className="text-3xl font-bold text-purple-600">+42%</p>
+                  <p className="text-sm text-gray-700">ROI Improvement</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
